@@ -1,0 +1,7 @@
+build/
+.gradle/
+local.properties
+.idea/caches/
+.idea/deploymentTargetSelector.xml
+*.jks
+*.keystore
